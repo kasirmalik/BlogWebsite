@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">My Blog Logo</title>
+  <desc id="logoDesc">A simple blog logo with a bookmark accent and text.</desc>
+
+  <!-- Bookmark accent -->
+  <g transform="translate(18,16)">
+    <rect x="0" y="0" width="24" height="64" rx="4" fill="#FF8A00"/>
+    <polygon points="0,64 12,52 24,64" fill="#E76F00"/>
+  </g>
+
+  <!-- Text -->
+  <g transform="translate(80,86)" font-family="Inter, Arial, sans-serif" font-weight="700">
+    <text x="0" y="0" font-size="40" fill="#111827">My</text>
+    <text x="66" y="0" font-size="40" fill="#0EA5A4">Blog</text>
+  </g>
+</svg>

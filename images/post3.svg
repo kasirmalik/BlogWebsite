@@ -1,0 +1,7 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#ede7f6"/>
+  <polygon points="150,40 180,160 120,160" fill="#5e35b1"/>
+  <text x="50%" y="50%" font-size="20" text-anchor="middle" fill="#ffffff" dy=".3em">
+    Lifestyle
+  </text>
+</svg>
